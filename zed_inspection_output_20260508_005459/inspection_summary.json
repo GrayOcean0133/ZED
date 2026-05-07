@@ -1,0 +1,143 @@
+{
+  "inspection_time": "20260508_005459",
+  "sdk_version": "5.3.0",
+  "device": {
+    "model": "ZED 2i",
+    "serial_number": 30957744,
+    "input_type": "INPUT_TYPE.USB"
+  },
+  "camera_config": {
+    "firmware_version": 1523,
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30.0
+  },
+  "calibration": {
+    "baseline_mm": 119.8327,
+    "left": {
+      "fx": 1104.5994,
+      "fy": 1104.5994,
+      "cx": 935.5335,
+      "cy": 531.4039,
+      "h_fov": 81.99,
+      "v_fov": 52.106,
+      "disto": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "right": {
+      "fx": 1104.5994,
+      "fy": 1104.5994,
+      "cx": 935.5335,
+      "cy": 531.4039,
+      "h_fov": 81.99,
+      "v_fov": 52.106
+    }
+  },
+  "depth": {
+    "valid_pixels": 994877,
+    "total_pixels": 2073600,
+    "valid_ratio": 0.4798,
+    "min_m": 0.2,
+    "max_m": 0.6642,
+    "mean_m": 0.4583,
+    "median_m": 0.4708,
+    "std_m": 0.0945
+  },
+  "pointcloud": {
+    "valid_points": 994877,
+    "x_range": [
+      -0.392,
+      0.375
+    ],
+    "y_range": [
+      -0.32,
+      0.013
+    ],
+    "z_range": [
+      0.2,
+      0.664
+    ]
+  },
+  "imu": {
+    "available": true,
+    "acceleration_m_s2": {
+      "x": 0.0056,
+      "y": -9.757794,
+      "z": 0.081523
+    },
+    "angular_velocity_rad_s": {
+      "x": -0.029422,
+      "y": 0.00289,
+      "z": 0.134907
+    },
+    "orientation_quaternion": {
+      "x": 0.003681,
+      "y": 0.00043,
+      "z": -0.000215,
+      "w": 0.999993
+    },
+    "effective_rate_hz": 8.22677324000235e+33
+  },
+  "barometer": {
+    "available": true,
+    "pressure_pa": 101396.34,
+    "relative_altitude_m": 2516.113
+  },
+  "sensors_firmware_version": 777,
+  "sensors": {
+    "accelerometer": {
+      "available": true,
+      "sampling_rate_hz": 400.0,
+      "noise_density": 0.0004400000034365803,
+      "random_walk": 0.02019999921321869
+    },
+    "gyroscope": {
+      "available": true,
+      "sampling_rate_hz": 400.0,
+      "noise_density": 0.004991999827325344,
+      "random_walk": 0.042399998754262924
+    },
+    "barometer": {
+      "available": true,
+      "sampling_rate_hz": 25.0
+    },
+    "magnetometer": {
+      "available": true
+    }
+  },
+  "output_files": [
+    "confidence_colormap.png",
+    "confidence_gray.png",
+    "depth_colormap_jet.png",
+    "depth_float32.npy",
+    "depth_uint16_mm.png",
+    "depth_view_right_sdk.png",
+    "depth_view_sdk.png",
+    "image_left.png",
+    "image_left_gray.png",
+    "image_left_unrectified.png",
+    "image_right.png",
+    "image_right_unrectified.png",
+    "image_side_by_side.png",
+    "imu_samples.csv",
+    "normals_rgb.png",
+    "normals_view_sdk.png",
+    "pointcloud_xyz.ply",
+    "pointcloud_xyz_raw.npy",
+    "pointcloud_xyzrgba.ply"
+  ]
+}
